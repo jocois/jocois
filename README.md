@@ -16,5 +16,3 @@ Experience Highlights
 - Implemented validation controls and workflow fixes that reduced recurring data errors by 30%
 - Led functional delivery across 30+ releases and 25+ requirements, process, and integration specifications
 - Supported systems and reporting for organizations serving 2,500+ users
-
-📫 Contact: jocoisf@gmail.com | GitHub
